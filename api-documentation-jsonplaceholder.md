@@ -24,4 +24,4 @@ This note documents two `GET` requests tested in the browser against the public 
 ## 3. Key Takeaways for API Documentation 
 * **Object (`{}`) vs. Array (`[]`):** `posts 1` returns one record,  while `/posts?userId=1` returns a list of matching records.
 * **Why It Matters:** Showing the exact wrapper tells the readers and the developers whether to expect a single item or loop through a collection.
-* **Reusable Path vs. Example:** Documenting `/posts/{id}` shows the template, while `/posts/1` proves what a real call looks like[span_12](start_span)[span_12](end_span).
+* **Reusable Path vs. Example:** Documenting `/posts/{id}` shows the template, while `/posts/1` proves what a real call looks like.
